@@ -96,29 +96,27 @@ bun run lint
 ```
 portfolio-section/
 ├── src/
-│   ├── components/          # React components
-│   │   ├── Background.tsx   # Animated background with theme support
-│   │   ├── Contact.tsx      # Contact section
-│   │   ├── Experience.tsx   # Work experience timeline
-│   │   ├── Extra.tsx        # Additional experience section
-│   │   ├── Hero.tsx         # Hero/landing section
-│   │   ├── Layout.tsx       # Main layout wrapper
-│   │   ├── Navbar.tsx       # Navigation bar
-│   │   ├── Projects.tsx     # Projects showcase
-│   │   ├── TechStack.tsx    # Technology stack grid
-│   │   └── ThemeToggle.tsx  # Theme switcher button
-│   ├── store/               # State management
-│   │   └── themeStore.ts    # Zustand theme store
-│   ├── App.tsx              # Main app component
-│   ├── main.tsx             # App entry point
-│   └── index.css            # Global styles & Tailwind config
-├── public/                  # Static assets
-├── dist/                    # Production build output
-├── index.html               # HTML template
-├── package.json             # Dependencies and scripts
-├── tsconfig.json            # TypeScript configuration
-├── vite.config.ts           # Vite configuration
-└── README.md                # This file
+│   ├── components/               # React components
+│   │   ├── Background.tsx        # Animated background
+│   │   ├── Contact.tsx           # Contact section
+│   │   ├── Experience.tsx        # Work experience timeline
+│   │   ├── Extra.tsx             # Additional experience section
+│   │   ├── Hero.tsx              # Hero/landing section
+│   │   ├── InteractiveBackground.tsx  # Particle effects
+│   │   ├── Layout.tsx            # Main layout wrapper
+│   │   ├── Navbar.tsx            # Navigation bar
+│   │   ├── Projects.tsx          # Projects showcase
+│   │   └── TechStack.tsx         # Technology stack grid
+│   ├── App.tsx                   # Main app component
+│   ├── main.tsx                  # App entry point
+│   └── index.css                 # Global styles & Tailwind config
+├── public/                       # Static assets
+├── dist/                         # Production build output
+├── index.html                    # HTML template
+├── package.json                  # Dependencies and scripts
+├── tsconfig.json                 # TypeScript configuration
+├── vite.config.ts                # Vite configuration
+└── README.md                     # This file
 ```
 
 ## 🎨 Customization
@@ -148,11 +146,12 @@ Fonts are loaded from Google Fonts:
 
 ## 🌟 Key Features Explained
 
-### Dark/Light Mode Toggle
-- **Implementation**: Zustand store with localStorage persistence
-- **Location**: Fixed button in bottom-right corner
-- **Animation**: Smooth icon rotation and color transitions
-- **Persistence**: Theme preference saved across sessions
+### Interactive Particle Effects
+- **Location**: Hero section only (top 800px)
+- **Particle Count**: 400 small particles (1-2px)
+- **Mouse Interaction**: Particles repel from cursor within 100px radius
+- **Performance**: Optimized 30fps animation loop
+- **Visual**: Subtle cyan glow with pulsing animation
 
 ### Enhanced Hover Effects
 All interactive elements feature sophisticated hover animations:
@@ -258,13 +257,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 📸 Screenshots
 
 ### Dark Mode
-The default theme features a cyber/tech aesthetic with cyan and purple accents.
-
-### Light Mode
-Clean, professional light theme with reduced opacity effects.
-
-### Mobile View
-Fully responsive design with mobile-optimized navigation and layouts.
+The portfolio features a cyber/tech aesthetic with cyan and purple accents, interactive particle effects, and smooth animations.
 
 ---
 
